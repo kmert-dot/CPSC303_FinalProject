@@ -88,5 +88,5 @@ python3 predict.py         # decisions for 10 requests the model never trained o
 
 - `pip: command not found`: use `python3 -m pip
 
-##AI Disclosure
+## AI Disclosure
 - I used AI to help make this readme. I also used it to debug errors when coding that I did not understand. 
