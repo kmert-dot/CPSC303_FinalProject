@@ -20,6 +20,7 @@ def check_access(request):
 
 def main():
     data = pd.read_csv("Amazon_employee_access.csv")
+    data = data.drop(columns=["id"])
     x = data.drop(columns=["target"])
     y = data["target"]
 
