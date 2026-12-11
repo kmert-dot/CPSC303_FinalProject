@@ -1,0 +1,4 @@
+model,roc_auc
+Dummy,0.5
+Random Forest,0.8589050666039972
+CatBoost,0.8873959813273797
