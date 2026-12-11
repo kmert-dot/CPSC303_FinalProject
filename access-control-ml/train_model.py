@@ -46,6 +46,7 @@ def try_cutoffs(model, x_test, y_test):
 
 def main():
     data = pd.read_csv("Amazon_employee_access.csv") #load data from train
+    data = data.drop(columns=["id"])
 
     x = data.drop(columns=["target"]) #the inputs except target
     y = data["target"] #the predicted answers
